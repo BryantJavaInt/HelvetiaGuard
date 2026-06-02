@@ -1,0 +1,31 @@
+# Build outputs
+target/
+dist/
+build/
+
+# Dependencies
+node_modules/
+
+# IDE
+.idea/
+*.iml
+*.class
+
+# Environment
+.env
+.env.*
+
+# Claude
+.claude/
+CLAUDE.md
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Maven wrapper jar (downloaded on first build)
+.mvn/wrapper/maven-wrapper.jar

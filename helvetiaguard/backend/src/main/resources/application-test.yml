@@ -1,0 +1,10 @@
+spring:
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: false
+
+app:
+  jwt:
+    secret: test-secret-key-for-unit-tests-only-not-for-production-use-at-all
+    expiration-ms: 86400000
