@@ -309,4 +309,4 @@ All endpoints except auth, Swagger, and `/actuator/health` require `Authorizatio
 
 **Bryant Giorgini**  
 Software Engineer — Backend & Full-Stack  
-Switzerland
+
